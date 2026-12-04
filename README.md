@@ -2,7 +2,7 @@
 
 A WordPress plugin that powers the calorie calculator on [DQ Menu Guide](https://dqmenuguide.com) — pick Dairy Queen menu items and sizes, and total the calories before you order.
 
-**Try it live:** https://dqmenuguide.com/calorie-calculator/
+**Visit the site:** https://dqmenuguide.com/
 
 ## What it does
 
